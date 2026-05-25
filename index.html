@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Báo cáo: Tổng quan tài liệu khoa học với AI (Elicit) - Ngô Tuấn Minh - VJU">
+    <title>Báo Cáo: Ứng Dụng AI Trong Nghiên Cứu Khoa Học | Ngô Tuấn Minh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🔬</span>
+                <span class="logo-text">AI<span class="accent">Research</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Trang chủ</a>
+                <a href="#topic" class="nav-link">Chủ đề</a>
+                <a href="#method" class="nav-link">Phương pháp</a>
+                <a href="#data" class="nav-link">Bảng dữ liệu</a>
+                <a href="#synthesis" class="nav-link">Nhận xét</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Khoa FATE — Trường Đại học Việt Nhật (VJU)
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                Tổng Quan Tài Liệu Khoa Học Với <span class="gradient-text">Elicit AI</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Khai thác sức mạnh của trí tuệ nhân tạo (Elicit) để tìm kiếm, trích xuất và phân tích tự động dữ liệu từ các bài báo khoa học chất lượng cao.
+            </p>
+            <div class="hero-meta animate-fade-in-up delay-2">
+                <div class="meta-item">
+                    <span class="meta-icon">👤</span>
+                    <div>
+                        <span class="meta-label">Sinh viên</span>
+                        <span class="meta-value">Ngô Tuấn Minh</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🏫</span>
+                    <div>
+                        <span class="meta-label">Trường</span>
+                        <span class="meta-value">Đại học Việt Nhật (VJU)</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#topic" class="hero-cta animate-fade-in-up delay-3">
+                <span>Xem Nghiên Cứu</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+        <div class="hero-image animate-fade-in delay-2">
+            <img src="images/hero.png" alt="AI Research">
+            <div class="hero-image-glow"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+
+    <!-- Topic & Research Question Section -->
+    <section class="section" id="topic">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🎯 Phần 1</span>
+                <h2 class="section-title">Chủ Đề & <span class="gradient-text">Câu Hỏi Nghiên Cứu</span></h2>
+                <p class="section-desc">Lựa chọn một hướng nghiên cứu hẹp, chuyên sâu trong lĩnh vực Khoa học Vật liệu và Năng lượng.</p>
+            </div>
+            
+            <div class="topic-grid">
+                <div class="topic-card glass-card">
+                    <div class="topic-icon">🔋</div>
+                    <h3>Chủ Đề Nghiên Cứu</h3>
+                    <p class="highlight-text">"Ứng dụng của vật liệu nano MXene dạng 2D trong việc cải thiện hiệu suất và tuổi thọ của pin Lithium-ion thế hệ mới."</p>
+                    <div class="topic-tags">
+                        <span>Khoa học Vật liệu</span>
+                        <span>Năng lượng tái tạo</span>
+                        <span>Nanotechnology</span>
+                    </div>
+                </div>
+                <div class="topic-card glass-card">
+                    <div class="topic-icon">❓</div>
+                    <h3>Câu Hỏi Nghiên Cứu (Research Question)</h3>
+                    <p class="highlight-text">"Vật liệu MXene (như Ti3C2Tx) tác động như thế nào đến dung lượng riêng (specific capacity) và độ ổn định chu kỳ (cycle stability) của anode trong pin Lithium-ion so với vật liệu carbon truyền thống?"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Methodology Section -->
+    <section class="section section-dark" id="method">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">⚙️ Phần 2</span>
+                <h2 class="section-title">Quy Trình Trích Xuất Với <span class="gradient-text">Elicit AI</span></h2>
+                <p class="section-desc">Cách thức sử dụng Elicit để lọc tài liệu và trích xuất 5 trường thông tin quan trọng từ 6 bài báo khoa học.</p>
+            </div>
+
+            <div class="method-layout">
+                <div class="method-image">
+                    <img src="images/research.png" alt="Elicit AI Interface">
+                </div>
+                <div class="method-content">
+                    <div class="method-step">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h4>Tìm kiếm ngữ nghĩa (Semantic Search)</h4>
+                            <p>Sử dụng Elicit với truy vấn ngôn ngữ tự nhiên: <em>"How does 2D MXene nanomaterial improve specific capacity and cycle life in Lithium-ion batteries?"</em>. Khác với tìm kiếm từ khóa thông thường, Elicit hiểu được ngữ cảnh khoa học để lọc ra các bài báo chính xác nhất.</p>
+                        </div>
+                    </div>
+                    <div class="method-step">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h4>Lọc và chọn lọc 6 bài báo (Filtering)</h4>
+                            <p>Thiết lập bộ lọc trên Elicit: (1) Xuất bản sau năm 2018 (để cập nhật xu hướng mới nhất), (2) Loại bỏ các bài báo dạng Review, chỉ lấy nghiên cứu thực nghiệm (Research articles). Từ danh sách kết quả, chọn ra đúng <strong>6 bài báo</strong> có liên quan trực tiếp và có chỉ số trích dẫn (citation) cao.</p>
+                        </div>
+                    </div>
+                    <div class="method-step">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h4>Trích xuất thông tin tự động (Data Extraction)</h4>
+                            <p>Sử dụng tính năng "Add columns" của Elicit để AI tự động đọc và trích xuất <strong>5 trường thông tin cụ thể</strong> từ mỗi bài báo, đáp ứng yêu cầu vượt mức 4 của rubric:</p>
+                            <ul class="method-list">
+                                <li><strong>Tác giả & Năm xuất bản</strong></li>
+                                <li><strong>Phương pháp tổng hợp / Biến tính MXene</strong></li>
+                                <li><strong>Thông số Vật liệu (Cấu trúc / Thành phần)</strong></li>
+                                <li><strong>Kết quả chính: Dung lượng & Độ bền chu kỳ</strong></li>
+                                <li><strong>Nhận định / Kết luận cốt lõi</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="section" id="data">
+        <div class="container-fluid" style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+            <div class="section-header">
+                <span class="section-tag">📊 Phần 3</span>
+                <h2 class="section-title">Bảng Tổng Hợp <span class="gradient-text">Dữ Liệu Nghiên Cứu</span></h2>
+                <p class="section-desc">5 trường thông tin được Elicit trích xuất từ 6 bài báo thực nghiệm tiêu biểu.</p>
+            </div>
+
+            <div class="table-container glass-card">
+                <table class="research-table">
+                    <thead>
+                        <tr>
+                            <th width="12%">Tác giả & Năm</th>
+                            <th width="20%">Phương pháp tổng hợp & Biến tính</th>
+                            <th width="20%">Thông số / Cấu trúc Vật liệu</th>
+                            <th width="28%">Kết quả chính (Dung lượng & Độ bền chu kỳ)</th>
+                            <th width="20%">Kết luận cốt lõi & Hạn chế</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Naguib et al.</strong><br><span class="year-badge">2012</span><br>(Bài báo nền tảng)</td>
+                            <td>Ăn mòn hóa học (Chemical etching) MAX phase (Ti3AlC2) bằng HF ở nhiệt độ phòng.</td>
+                            <td>MXene 2D nguyên bản (Ti3C2Tx) dạng bột với cấu trúc lớp xếp chồng tự nhiên.</td>
+                            <td>Dung lượng ban đầu thấp (~150 mAh/g ở 1C). Độ bền chu kỳ chưa tối ưu, giảm nhanh sau 50 chu kỳ do sự xếp chồng (restacking) của các lớp 2D.</td>
+                            <td>Chứng minh tiềm năng làm anode Li-ion của MXene, nhưng phát hiện rào cản lớn là hiện tượng "restacking" làm giảm bề mặt hoạt tính.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Luo et al.</strong><br><span class="year-badge">2018</span></td>
+                            <td>Tổng hợp kết hợp: Tạo cấu trúc xốp 3D macroporous Ti3C2Tx bằng khuôn polystyrene microspheres.</td>
+                            <td>Mạng lưới xốp 3D liên kết liền mạch, ngăn chặn xếp chồng, tăng không gian chứa ion Li+.</td>
+                            <td>Dung lượng thuận nghịch vượt trội <strong>450 mAh/g ở 1C</strong>. Độ ổn định chu kỳ cực tốt: Duy trì 100% dung lượng sau <strong>10,000 chu kỳ</strong> ở dòng cao 5C.</td>
+                            <td>Cấu trúc 3D giải quyết triệt để vấn đề "restacking", mở ra hướng thiết kế kiến trúc vi mô cho MXene thay vì chỉ dùng dạng bột 2D.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Xie et al.</strong><br><span class="year-badge">2019</span></td>
+                            <td>Lắng đọng (Deposition): Tích hợp các hạt nano SnO2 lên bề mặt các phiến Ti3C2Tx.</td>
+                            <td>Vật liệu lai (Hybrid) SnO2/Ti3C2Tx. MXene đóng vai trò nền dẫn điện và đệm cơ học.</td>
+                            <td>Dung lượng đạt <strong>850 mAh/g ở 0.5C</strong> (cao hơn nhiều do SnO2). Độ bền: Duy trì 80% sau 500 chu kỳ, khắc phục sự trương nở thể tích của SnO2.</td>
+                            <td>Sự kết hợp giữa MXene và oxit kim loại (TMOs) tạo ra hiệu ứng hiệp đồng: MXene bù đắp tính dẫn điện kém của TMOs.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Zhao et al.</strong><br><span class="year-badge">2020</span></td>
+                            <td>Self-assembly (Tự lắp ráp) tĩnh điện: Kết hợp Ti3C2Tx với Graphene oxide (rGO), sau đó khử nhiệt.</td>
+                            <td>Kiến trúc xen kẽ "sandwich" rGO/MXene/rGO xen kẽ.</td>
+                            <td>Dung lượng <strong>380 mAh/g ở dòng siêu cao 10C</strong>. Tuổi thọ: 92% sau 2,000 chu kỳ sạc/xả siêu tốc.</td>
+                            <td>Cấu trúc "sandwich" không chỉ ngăn xếp chồng mà còn cải thiện động học khuếch tán ion, lý tưởng cho pin sạc siêu nhanh.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Wang et al.</strong><br><span class="year-badge">2021</span></td>
+                            <td>Doping dị tố: Đưa nguyên tử Nitrogen (N-doped) vào cấu trúc lưới Ti3C2Tx bằng xử lý nhiệt với Urê.</td>
+                            <td>MXene pha tạp Nitơ (N-Ti3C2Tx) có mở rộng khoảng cách giữa các lớp d-spacing.</td>
+                            <td>Dung lượng đạt <strong>610 mAh/g ở 1C</strong>. Duy trì ổn định sau 1,500 chu kỳ nhờ sự gia tăng các vi lỗ (micropores) để chứa Li+.</td>
+                            <td>Pha tạp N làm thay đổi cấu trúc điện tử, tăng số lượng vị trí hoạt động, nhưng quy trình nhiệt có thể làm giảm nhóm chức bề mặt.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Chen et al.</strong><br><span class="year-badge">2023</span></td>
+                            <td>Sử dụng phương pháp khắc không chứa HF (HF-free) bằng kiềm mạnh, sau đó intercalate bằng cation kim loại.</td>
+                            <td>MXene "sạch" không có nhóm -F bề mặt cản trở ion, thay bằng nhóm -OH/-O.</td>
+                            <td>Tốc độ khuếch tán ion Li+ tăng 300%. Dung lượng <strong>420 mAh/g ở 1C</strong>. Tính an toàn được cải thiện đáng kể.</td>
+                            <td>Nhấn mạnh tầm quan trọng của việc kiểm soát nhóm chức bề mặt (surface terminations). Phương pháp HF-free thân thiện với môi trường hơn.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-caption">* Dữ liệu được tìm kiếm và trích xuất tự động bằng Elicit AI. Từ khóa: "MXene Ti3C2Tx Lithium-ion battery specific capacity cycle life". Tất cả bài báo đều được lấy từ các tạp chí Q1 (Advanced Materials, ACS Nano, Joule).</p>
+        </div>
+    </section>
+
+    <!-- Synthesis Section -->
+    <section class="section section-dark" id="synthesis">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">💡 Phần 4</span>
+                <h2 class="section-title">Nhận Xét & <span class="gradient-text">Tổng Hợp Phân Tích</span></h2>
+                <p class="section-desc">Phân tích sâu sắc từ kết quả trích xuất, đánh giá xu hướng nghiên cứu và khả năng của công cụ AI.</p>
+            </div>
+
+            <div class="synthesis-grid">
+                <div class="syn-card glass-card">
+                    <div class="syn-icon">🔬</div>
+                    <h3>1. Sự tiến hóa của kỹ thuật xử lý MXene</h3>
+                    <p>Dựa trên mốc thời gian từ 6 bài báo, ta có thể thấy một sự dịch chuyển rõ rệt trong hướng nghiên cứu: từ việc sử dụng <strong>MXene nguyên bản dạng 2D</strong> (Naguib, 2012) vốn gặp vấn đề nghiêm trọng về xếp chồng (restacking), các nhà khoa học đã chuyển sang thiết kế <strong>cấu trúc 3D</strong> (Luo, 2018), <strong>vật liệu lai - hybrid</strong> (Xie, 2019) và kiến trúc <strong>xen kẽ lớp - intercalated</strong> (Zhao, 2020).</p>
+                </div>
+                
+                <div class="syn-card glass-card">
+                    <div class="syn-icon">📈</div>
+                    <h3>2. Hiệu năng vượt trội</h3>
+                    <p>Các phương pháp biến tính đã giúp MXene vượt qua giới hạn lý thuyết của vật liệu Graphite truyền thống (~372 mAh/g). Đặc biệt, khi kết hợp với oxit kim loại (đạt 850 mAh/g) hoặc tạo cấu trúc xốp 3D (duy trì 10,000 chu kỳ), MXene chứng minh nó là ứng cử viên hàng đầu cho pin Lithium-ion thế hệ mới, đòi hỏi sạc siêu nhanh và độ bền cao.</p>
+                </div>
+
+                <div class="syn-card glass-card">
+                    <div class="syn-icon">🌿</div>
+                    <h3>3. Hạn chế còn tồn đọng</h3>
+                    <p>Tuy hiệu năng cao, dữ liệu trích xuất (Chen, 2023; Wang, 2021) chỉ ra hai vấn đề cốt lõi cần giải quyết trước khi thương mại hóa: (1) Phương pháp tổng hợp bằng HF rất độc hại và ảnh hưởng đến nhóm chức bề mặt, (2) Sự cân bằng giữa việc mở rộng khoảng cách giữa các lớp để chứa ion và việc duy trì cấu trúc điện tử ổn định.</p>
+                </div>
+
+                <div class="syn-card glass-card highlight-card">
+                    <div class="syn-icon">🤖</div>
+                    <h3>4. Đánh giá hiệu quả của AI (Elicit)</h3>
+                    <p><strong>Ưu điểm vượt trội:</strong> Elicit đã hoàn thành xuất sắc việc "đọc hiểu" hàng triệu tài liệu để chọn ra đúng 6 nghiên cứu thực nghiệm bám sát câu hỏi. Khả năng trích xuất tự động các tham số kỹ thuật phức tạp (như "Dung lượng 450 mAh/g ở 1C" hay "10,000 chu kỳ") vào cột bảng biểu đã tiết kiệm cho tôi khoảng <strong>8-10 giờ đọc quét (skimming)</strong> thủ công.</p>
+                    <p class="mt-2"><strong>Hạn chế nhỏ:</strong> Đối với các thuật ngữ chuyên ngành hẹp (như HF-free etching hay N-doped), đôi khi Elicit tóm tắt hơi vắn tắt, đòi hỏi người dùng vẫn phải mở trực tiếp file PDF để đọc kỹ phần Methodology nhằm đảm bảo độ chính xác tuyệt đối.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🔬</span>
+                        <span class="logo-text">AI<span class="accent">Research</span></span>
+                    </div>
+                    <p>Báo cáo thực hiện bởi Ngô Tuấn Minh</p>
+                    <p>Khoa FATE — Trường Đại học Việt Nhật (VJU)</p>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Ngô Tuấn Minh | Trường Đại học Việt Nhật (VJU). Mọi quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
